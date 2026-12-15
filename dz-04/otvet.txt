@@ -41,6 +41,3 @@ images/avatar.svg:
 
 images/avatar.svg это относительный путь, браузер ищет файл от папки, где лежит index.html.
 https://developer.mozilla.org/ru/docs/Web/HTML это полный URL, в нём есть https и адрес сайта, он открывается откуда угодно.
-
-Как запустить: открыть index.html в браузере.
-Проверка: картинка видна, ссылки работают.
