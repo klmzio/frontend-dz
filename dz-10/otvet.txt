@@ -1,0 +1,62 @@
+Задание 10
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid</title>
+    <style>
+        .grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+        .card { position: relative; border: 1px solid black; padding: 30px 10px 10px; overflow-wrap: anywhere; }
+        .badge { position: absolute; top: 5px; right: 5px; background: yellow; }
+    </style>
+</head>
+<body>
+    <h1>Каталог</h1>
+    <div class="grid">
+        <div class="card">
+            <span class="badge">Новое</span>
+            <h2>HTML</h2>
+            <p>Категория: разметка</p>
+            <p>Теги страницы.</p>
+        </div>
+        <div class="card">
+            <span class="badge">Новое</span>
+            <h2>CSS</h2>
+            <p>Категория: стили</p>
+            <p>Цвета и отступы.</p>
+        </div>
+        <div class="card">
+            <span class="badge">Хит</span>
+            <h2>Flex</h2>
+            <p>Категория: раскладка</p>
+            <p>Элементы в ряд.</p>
+        </div>
+        <div class="card">
+            <span class="badge">Хит</span>
+            <h2>Grid</h2>
+            <p>Категория: раскладка</p>
+            <p>Колонки и строки.</p>
+        </div>
+        <div class="card">
+            <span class="badge">Урок</span>
+            <h2>Git</h2>
+            <p>Категория: инструменты</p>
+            <p>Коммиты.</p>
+        </div>
+        <div class="card">
+            <span class="badge">Урок</span>
+            <h2>Chrome</h2>
+            <p>Категория: инструменты</p>
+            <p>DevTools.</p>
+        </div>
+    </div>
+</body>
+</html>
+
+display: grid делает сетку, grid-template-columns: 1fr 1fr 1fr даёт три колонки, gap задаёт расстояние.
+У карточки position: relative, у бейджа position: absolute, поэтому бейдж стоит относительно карточки, а не окна.
+
+Как запустить: открыть index.html в браузере.
+Проверка: шесть карточек, три колонки, бейджи внутри своих карточек.

@@ -1,0 +1,35 @@
+Задание 09
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+    <style>
+        header, nav, .cards { display: flex; flex-wrap: wrap; gap: 12px; }
+        .card { flex: 1 1 200px; border: 1px solid black; padding: 10px; }
+    </style>
+</head>
+<body>
+    <header>
+        <b>УчиВеб</b>
+        <nav>
+            <a href="#cards">Курсы</a>
+            <a href="#cards">Помощь</a>
+        </nav>
+        <button type="button">Войти</button>
+    </header>
+
+    <div class="cards" id="cards">
+        <div class="card">HTML</div>
+        <div class="card">CSS. Тут длинный текст, чтобы проверить перенос: цвета, отступы, размеры и расположение блоков на странице.</div>
+        <div class="card">Git</div>
+    </div>
+</body>
+</html>
+
+display: flex ставит элементы в ряд, flex-wrap: wrap переносит их, gap задаёт расстояние.
+flex: 1 1 200px значит, что карточка может растягиваться и сжиматься от 200px.
+
+Проверка: на ширине 320, 768 и 1280px элементы не накладываются, короткий и длинный текст помещаются.

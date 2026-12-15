@@ -1,0 +1,21 @@
+Задание 13
+
+Строка классов: flex flex-wrap gap-4 items-center p-4
+
+flex: display: flex, элементы в ряд.
+flex-wrap: flex-wrap: wrap, перенос на новую строку.
+gap-4: gap: 1rem, расстояние между элементами (обычно 16px).
+items-center: align-items: center, выравнивание по центру по поперечной оси.
+p-4: padding: 1rem, внутренний отступ (обычно 16px).
+
+То же самое на CSS:
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+    padding: 1rem;
+}
+
+Плюс: стили пишутся прямо в HTML, не нужно придумывать имена классов.
+Минус: строка классов получается длинной, и её труднее читать, чем один класс .row.

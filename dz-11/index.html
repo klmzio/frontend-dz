@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Адаптивный каталог</title>
+    <style>
+        img { max-width: 100%; height: auto; }
+        nav { display: flex; flex-direction: column; gap: 10px; }
+        .grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+        .card { border: 1px solid black; padding: 10px; }
+
+        @media (min-width: 768px) {
+            nav { flex-direction: row; }
+            .grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        @media (min-width: 1280px) {
+            .grid { grid-template-columns: 1fr 1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#catalog">Каталог</a>
+        <a href="#about">О проекте</a>
+    </nav>
+
+    <h1>Каталог</h1>
+    <img src="images/cover.svg" width="600" height="200" alt="Голубая обложка с листом бумаги">
+
+    <div class="grid" id="catalog">
+        <div class="card"><h2>HTML</h2><p>Теги страницы.</p></div>
+        <div class="card"><h2>CSS</h2><p>Цвета и отступы.</p></div>
+        <div class="card"><h2>Flex</h2><p>Элементы в ряд.</p></div>
+        <div class="card"><h2>Grid</h2><p>Колонки и строки.</p></div>
+        <div class="card"><h2>Git</h2><p>Коммиты.</p></div>
+        <div class="card"><h2>Chrome</h2><p>DevTools.</p></div>
+    </div>
+
+    <p id="about">DOCUMENTOLOG</p>
+</body>
+</html>

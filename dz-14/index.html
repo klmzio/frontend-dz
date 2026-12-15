@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог ресурсов</title>
+    <style>
+        a:hover { color: red; }
+        a:focus-visible { outline: 3px solid orange; }
+        .grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+        .card { border: 1px solid black; padding: 10px; }
+
+        @media (min-width: 768px) {
+            .grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        @media (min-width: 1280px) {
+            .grid { grid-template-columns: 1fr 1fr 1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <b>УчиВеб</b>
+        <nav><a href="#catalog">Каталог</a></nav>
+    </header>
+
+    <main>
+        <section>
+            <h1>Каталог учебных ресурсов</h1>
+            <p>Темы для начинающих.</p>
+        </section>
+
+        <p>Фильтры (только макет, не работают):</p>
+        <button type="button" disabled>Все</button>
+        <button type="button" disabled>Стили</button>
+
+        <section id="catalog">
+            <h2>Ресурсы</h2>
+            <div class="grid">
+                <div class="card"><h3>HTML</h3><a href="https://developer.mozilla.org/ru/docs/Web/HTML">HTML на MDN</a></div>
+                <div class="card"><h3>CSS</h3><a href="https://developer.mozilla.org/ru/docs/Web/CSS">CSS на MDN</a></div>
+                <div class="card"><h3>Формы</h3><p>Поля и подписи.</p></div>
+                <div class="card"><h3>Таблицы</h3><p>Строки и колонки.</p></div>
+                <div class="card"><h3>Flex</h3><p>Элементы в ряд.</p></div>
+                <div class="card"><h3>Grid</h3><p>Сетка.</p></div>
+                <div class="card"><h3>Git</h3><p>Коммиты.</p></div>
+                <div class="card"><h3>DevTools</h3><p>Проверка стилей.</p></div>
+            </div>
+        </section>
+    </main>
+
+    <footer><p>2026. Учебный пример.</p></footer>
+</body>
+</html>
