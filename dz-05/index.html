@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма заявки</title>
+</head>
+<body>
+    <h1>Заявка на курс</h1>
+    <p>Все поля обязательные. Вводите данные.</p>
+
+    <form>
+        <p>
+            <label for="name">Имя (обязательно)</label><br>
+            <input type="text" id="name" name="name" required minlength="2" maxlength="50" autocomplete="off">
+        </p>
+
+        <p>
+            <label for="email">Email (обязательно)</label><br>
+            <input type="email" id="email" name="email" required autocomplete="off">
+        </p>
+
+        <p>
+            <label for="direction">Направление (обязательно)</label><br>
+            <select id="direction" name="direction" required>
+                <option value="">Выберите направление</option>
+                <option value="frontend">Frontend</option>
+                <option value="backend">Backend</option>
+                <option value="design">Дизайн</option>
+            </select>
+        </p>
+
+        <p>
+            <label for="message">Сообщение (обязательно, от 10 символов)</label><br>
+            <textarea id="message" name="message" rows="5" cols="30" required minlength="10" maxlength="500"></textarea>
+        </p>
+
+        <button type="submit">Отправить</button>
+    </form>
+</body>
+</html>
